@@ -1,4 +1,4 @@
-y# MedTech Cost Tracker
+# MedTech Cost Tracker
 
 A lightweight Flask application for recording and reviewing expenditure associated with medical technology services. Track medical equipment purchases, clinical consumables, maintenance, calibration, software and training costs in one place.
 

@@ -1,8 +1,8 @@
-# MedTech Cost Tracker
+y# MedTech Cost Tracker
 
 A lightweight Flask application for recording and reviewing expenditure associated with medical technology services. Track medical equipment purchases, clinical consumables, maintenance, calibration, software and training costs in one place.
 
-> **Scope and safety:** This is an educational/admin cost-tracking project, not a medical device, clinical decision-support system or regulated finance system. Do not enter patient-identifiable, clinical, commercially sensitive or otherwise confidential information. It has not been validated for operational use in a healthcare organisation.
+**Scope and safety:** This is an educational/admin cost-tracking project, not a medical device, clinical decision-support system or regulated finance system. Do not enter patient-identifiable, clinical, commercially sensitive or otherwise confidential information. It has not been validated for operational use in a healthcare organisation.
 
 ## Features
 
@@ -45,7 +45,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-### 3. Install dependencies
+### 3. Install dependenci
 
 ```bash
 python -m pip install --upgrade pip
